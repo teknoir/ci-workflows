@@ -7,7 +7,7 @@
 # charts/ci-runners/arc/*.yaml. GitHub stops sending jobs to runners more than
 # 30 days older than a newer runner release, so a runner bump PR should land
 # within days.
-FROM ghcr.io/actions/actions-runner:2.338.2@sha256:6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300
+FROM ghcr.io/actions/actions-runner:2.339.1@sha256:c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f
 ARG YQ_VERSION=v4.54.3
 ARG HELM_VERSION=v4.3.0
 ENV PIP_BREAK_SYSTEM_PACKAGES=1
